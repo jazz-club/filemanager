@@ -1,11 +1,16 @@
-![PinkBox](https://i.imgur.com/4VSdt3V.gif)
+
+<p align="center">
+  <img src="https://i.imgur.com/4VSdt3V.gif" width="50%"/>
+</p>
+
 # <3
 
 PinkBox is a containerised self hostable encrypted file web manager built with a blackbox philosophy, PinkBox encrypts all files, metadata, and user data using **ChaCha20-Poly1305** encryption (`PBX2`), **Argon2id** for credential hashing, **HMAC-SHA256** for blind indexing, and a reverse proxy server with an encrypted auditing system. 
 
 PinkBox also features embedded encrypted media previews and customisable file sharing.
 
-![pinkbox](https://i.imgur.com/nfm0b1H.png)
+
+![pinkbox]( https://i.imgur.com/nfm0b1H.png )
 ![pinkbox2](https://i.imgur.com/1anqrgE.png)
 
 You can access PinkBox [here](https://vault.trashisland.online/).
